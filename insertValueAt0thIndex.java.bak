@@ -1,0 +1,30 @@
+import java.util.Scanner;
+import java.util.Arrays;
+class insertValueAt0thIndex 
+{
+	public static void main(String[] args) 
+	{
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the array size");
+		int [] a = new int[sc.nextInt()];
+		System.out.println("Enter the array one by one");
+		for(int i=0; i<=a.length-1; i++)
+		{
+			a[i]=sc.nextInt();
+		}
+		System.out.println("enter the element");
+		int element = sc.nextInt();
+		System.out.println(Arrays.toString(insertElement(a,element)));
+
+	}
+	public static int[] insertElement(int[] a, int element)
+	{
+		int [] b = new int[a.lenth+1];
+		for(int i=0; i<=a.length-1; i++)
+		{
+		b[i+1]=a[i];
+		}
+	b[0]=element;
+	return b;
+}
+}
